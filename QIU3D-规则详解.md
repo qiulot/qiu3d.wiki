@@ -1,7 +1,15 @@
 # QIU3D 规则详解
 
+* [QIU3D简介](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#qiu3d-%E7%AE%80%E4%BB%8B)
+* [开始游戏](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E5%BC%80%E5%A7%8B%E6%B8%B8%E6%88%8F)
+* [游戏概述](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E6%B8%B8%E6%88%8F%E6%A6%82%E8%BF%B0)
+   * [游戏玩法与流程](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E6%B8%B8%E6%88%8F%E7%8E%A9%E6%B3%95%E4%B8%8E%E6%B5%81%E7%A8%8B)
+   * [奖池累计](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E5%A5%96%E6%B1%A0%E7%B4%AF%E7%A7%AF)
+   * [奖池瓜分](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E5%A5%96%E6%B1%A0%E7%93%9C%E5%88%86)
 
-
+* [其他游戏机制](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E5%85%B6%E4%BB%96%E6%B8%B8%E6%88%8F%E6%9C%BA%E5%88%B6)
+   * [邀请奖励](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E9%82%80%E8%AF%B7%E5%A5%96%E5%8A%B1)
+   * [游戏基金会](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E6%B8%B8%E6%88%8F%E5%9F%BA%E9%87%91%E4%BC%9A)
 
 ## QIU3D 简介
 简单来说 QIU3D 就是：
