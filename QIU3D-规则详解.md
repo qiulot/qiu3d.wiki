@@ -1,4 +1,4 @@
-# QIU3D 规则详解
+
 
 * [QIU3D简介](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#qiu3d-%E7%AE%80%E4%BB%8B)
 * [开始游戏](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E5%BC%80%E5%A7%8B%E6%B8%B8%E6%88%8F)
@@ -12,7 +12,7 @@
    * [游戏基金会](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E6%B8%B8%E6%88%8F%E5%9F%BA%E9%87%91%E4%BC%9A)
 
 ## QIU3D 简介
-简单来说 QIU3D 就是：
+简单来说 [QIU3D](https://3d.qiulot.io) 就是：
 
 * 这是一个基于足球比赛的乐透，在每场足球比赛结束时购买了对应比赛奖券的玩家获得对应的奖金
 * 在一场比赛当中大家可以买 1 到多张奖券，每张奖券包含玩家针对对应比赛中的一到五种（至少一种）要素进行的主观预测：如主队胜负平、总进球数、主队赢球数，分别是三种不同的要素。持有奖券的玩家成为股东。当前比赛每售出一张奖券，奖券的价格就会随之微幅上升。
