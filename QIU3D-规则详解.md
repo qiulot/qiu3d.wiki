@@ -1,3 +1,19 @@
+* [QIU3D简介](* [QIU3D简介](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#qiu3d-%E7%AE%80%E4%BB%8B)
+   * [玩法1: 球票竞猜](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E7%8E%A9%E6%B3%951-%E7%90%83%E7%A5%A8%E7%AB%9E%E7%8C%9C)
+   * [玩法2: 足彩投注](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E7%8E%A9%E6%B3%952-%E8%B6%B3%E5%BD%A9%E6%8A%95%E6%B3%A8)
+   * [玩法3: 邀请奖励](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E7%8E%A9%E6%B3%953-%E9%82%80%E8%AF%B7%E5%A5%96%E5%8A%B1)
+   * [玩法4: 球票分红（自动）](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E7%8E%A9%E6%B3%954-%E7%90%83%E7%A5%A8%E5%88%86%E7%BA%A2%E8%87%AA%E5%8A%A8)
+* [游戏玩法与流程](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E6%B8%B8%E6%88%8F%E7%8E%A9%E6%B3%95%E4%B8%8E%E6%B5%81%E7%A8%8B)
+
+   * [准备游戏](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E5%87%86%E5%A4%87%E6%B8%B8%E6%88%8F)
+   * [开始游戏](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E5%BC%80%E5%A7%8B%E6%B8%B8%E6%88%8F)
+   * [游戏锁定](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E6%B8%B8%E6%88%8F%E9%94%81%E5%AE%9A)
+   * [游戏结束](游戏结束)
+* [补充说明](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E5%A5%96%E6%B1%A0%E8%AF%B4%E6%98%8E)
+   * [奖池说明](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E5%A5%96%E6%B1%A0%E8%AF%B4%E6%98%8E)
+   * [玩家保险柜与提现](https://github.com/qiulot/qiu3d/wiki/QIU3D%E6%B8%B8%E6%88%8F%E4%BB%8B%E7%BB%8D#%E7%8E%A9%E5%AE%B6%E4%BF%9D%E9%99%A9%E6%9F%9C%E4%B8%8E%E6%8F%90%E7%8E%B0)
+   * [球票竞猜中奖返还规则](球票竞猜中奖返还规则)
+
 ## QIU3D 简介
 
  [QIU3D](https://3d.qiulot.io) 是一款基于以太坊智能合约的足球比赛公平竞猜游戏。提供球票竞猜，足彩投注，邀请奖励，球票分红等多种玩法。
