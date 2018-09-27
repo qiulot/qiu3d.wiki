@@ -12,7 +12,7 @@
 * [补充说明](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E5%A5%96%E6%B1%A0%E8%AF%B4%E6%98%8E)
    * [奖池说明](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E5%A5%96%E6%B1%A0%E8%AF%B4%E6%98%8E)
    * [玩家保险柜与提现](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E7%8E%A9%E5%AE%B6%E4%BF%9D%E9%99%A9%E6%9F%9C%E4%B8%8E%E6%8F%90%E7%8E%B0)
-   * [球票竞猜中奖返还规则](球票竞猜中奖返还规则)
+   * [球票竞猜中奖返还规则](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E7%8E%A9%E5%AE%B6%E4%BF%9D%E9%99%A9%E6%9F%9C%E4%B8%8E%E6%8F%90%E7%8E%B0)
 
 ## QIU3D 简介
 
