@@ -1,6 +1,6 @@
 * [QIU3D简介](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#qiu3d-%E7%AE%80%E4%BB%8B)
    * [玩法1: 球票竞猜](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E7%8E%A9%E6%B3%951-%E7%90%83%E7%A5%A8%E7%AB%9E%E7%8C%9C)
-   * [玩法2: 赛事竞猜](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E7%8E%A9%E6%B3%952-%E8%B6%B3%E5%BD%A9%E6%8A%95%E6%B3%A8)
+   * [玩法2: 赛事竞猜](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B#%E7%8E%A9%E6%B3%952-%E8%B5%9B%E4%BA%8B%E7%AB%9E%E7%8C%9C)
    * [玩法3: 邀请奖励](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E7%8E%A9%E6%B3%953-%E9%82%80%E8%AF%B7%E5%A5%96%E5%8A%B1)
    * [玩法4: 球票分红（自动）](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E7%8E%A9%E6%B3%954-%E7%90%83%E7%A5%A8%E5%88%86%E7%BA%A2%E8%87%AA%E5%8A%A8)
 * [游戏玩法与流程](https://github.com/qiulot/qiu3d/wiki/QIU3D-%E8%A7%84%E5%88%99%E8%AF%A6%E8%A7%A3#%E6%B8%B8%E6%88%8F%E7%8E%A9%E6%B3%95%E4%B8%8E%E6%B5%81%E7%A8%8B)
